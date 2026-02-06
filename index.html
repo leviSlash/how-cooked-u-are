@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Cooked Am I?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- STATE 1: START SCREEN -->
+    <div id="startScreen" class="screen active">
+        <div class="container">
+            <h1>How Cooked Am I?</h1>
+            <p class="subtitle">Take this quiz to find out just how cooked you really are</p>
+            <button id="startBtn" class="btn">Start</button>
+        </div>
+    </div>
+
+    <!-- STATE 2: QUIZ SCREEN -->
+    <div id="quizScreen" class="screen">
+        <div class="container">
+            <div id="questionContainer">
+                <h2 id="questionText"></h2>
+                <div id="answersContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STATE 3: RESULTS SCREEN -->
+    <div id="resultsScreen" class="screen">
+        <div class="container">
+            <h1 id="resultTitle"></h1>
+            <p id="resultDescription"></p>
+            <button id="restartBtn" class="btn">Take Quiz Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
